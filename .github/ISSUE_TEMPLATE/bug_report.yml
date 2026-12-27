@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a bug.
+labels: ["type: bug"]
+
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - protocol
+        - core
+        - daemon
+        - client
+        - skills
+        - testing
+        - tooling
+        - documentation
+        - other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Explain clearly what went wrong.
+      placeholder: I found a bug where [...]
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: List the minimal steps needed to reproduce the bug.
+      placeholder: |
+        1. Run '...'
+        2. Trigger '...'
+        3. Observe error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Explain what you expected to happen instead.
+      placeholder: I expected [...]
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Provide your system details and commit hash.
+      placeholder: "Linux x86_64 | rustc 1.x.x | wasm32-unknown-unknown | commit abc1234"
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log output
+      description: Paste any relevant logs.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add any extra details or screenshots about the bug.
+      placeholder: Here is a screenshot of [...]
+    validations:
+      required: false

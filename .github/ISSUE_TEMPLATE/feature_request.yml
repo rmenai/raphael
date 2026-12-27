@@ -1,0 +1,65 @@
+name: Feature request
+description: Suggest a new idea or an improvement.
+labels: ["type: feat"]
+
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - protocol
+        - core
+        - daemon
+        - client
+        - skills
+        - testing
+        - tooling
+        - documentation
+        - other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Describe the problem this feature should solve.
+      placeholder: Currently, Raphael cannot [...]
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you expect this feature to work.
+      placeholder: Add support for [...]
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any other approaches you considered.
+      placeholder: Considered doing [...] instead.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: impact
+    attributes:
+      label: Architectural impact
+      options:
+        - label: This may require an Architecture Decision Record (ADR).
+          required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add any extra details or screenshots about the request.
+      placeholder: Here is a screenshot of [...]
+    validations:
+      required: false
