@@ -55,7 +55,8 @@ body:
     attributes:
       label: Environment
       description: Provide your system details and commit hash.
-      placeholder: "Linux x86_64 | rustc 1.x.x | wasm32-unknown-unknown | commit abc1234"
+      placeholder:
+        "Linux x86_64 | rustc 1.x.x | wasm32-unknown-unknown | commit abc1234"
     validations:
       required: false
 

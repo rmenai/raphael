@@ -38,6 +38,14 @@ body:
     validations:
       required: true
 
+  - type: checkboxes
+    id: impact
+    attributes:
+      label: Architectural impact
+      options:
+        - label: This may require an Architecture Decision Record (ADR).
+          required: false
+
   - type: textarea
     id: alternatives
     attributes:
@@ -46,14 +54,6 @@ body:
       placeholder: Considered doing [...] instead.
     validations:
       required: false
-
-  - type: checkboxes
-    id: impact
-    attributes:
-      label: Architectural impact
-      options:
-        - label: This may require an Architecture Decision Record (ADR).
-          required: false
 
   - type: textarea
     id: context
